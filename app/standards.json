@@ -1,0 +1,46 @@
+{
+  "ASTM D6751-24 (selected limits; grade 2-B S15 unless noted)": {
+    "edition": "ASTM D6751-24; public selected-limit summary, confirm full current text and grade",
+    "limits": {
+      "density": {"min": null, "max": null, "unit": "kg/m³", "method": "ASTM D4052", "note": "Not specified in D6751"},
+      "viscosity": {"min": 1.9, "max": 6.0, "unit": "mm²/s", "method": "ASTM D445"},
+      "acid": {"min": null, "max": 0.50, "unit": "mg KOH/g", "method": "ASTM D664"},
+      "flash": {"min": 93, "max": null, "unit": "°C", "method": "ASTM D93"},
+      "water": {"min": null, "max": 0.05, "unit": "% volume", "method": "ASTM D2709", "note": "Water and sediment combined"},
+      "sediment": {"min": null, "max": 0.05, "unit": "% volume", "method": "ASTM D2709", "note": "Water and sediment combined"},
+      "free_glycerol": {"min": null, "max": 0.020, "unit": "% mass", "method": "ASTM D6584"},
+      "total_glycerol": {"min": null, "max": 0.240, "unit": "% mass", "method": "ASTM D6584"},
+      "ester": {"min": null, "max": null, "unit": "% mass", "method": "No D6751 limit"},
+      "iodine": {"min": null, "max": null, "unit": "g I₂/100 g", "method": "No D6751 limit"},
+      "cetane": {"min": 45, "max": null, "unit": "number", "method": "ASTM D613"},
+      "sulfur": {"min": null, "max": 15, "unit": "mg/kg", "method": "ASTM D5453", "note": "S15 grade; S500 permits 500 mg/kg"},
+      "oxidation": {"min": 3, "max": null, "unit": "h", "method": "EN 15751"},
+      "cloud": {"min": null, "max": null, "unit": "°C", "method": "ASTM D2500", "note": "Report; no universal pass limit"},
+      "pour": {"min": null, "max": null, "unit": "°C", "method": "Not specified in D6751"}
+    }
+  },
+  "EN 14214:2012+A2:2019 (selected)": {
+    "edition": "EN 14214:2012+A2:2019; selected requirements",
+    "limits": {
+      "density": {"min": 860, "max": 900, "unit": "kg/m³", "method": "EN ISO 3675 / EN ISO 12185"},
+      "viscosity": {"min": 3.5, "max": 5.0, "unit": "mm²/s", "method": "EN ISO 3104"},
+      "acid": {"min": null, "max": 0.50, "unit": "mg KOH/g", "method": "EN 14104"},
+      "flash": {"min": 120, "max": null, "unit": "°C", "method": "EN ISO 3679"},
+      "water": {"min": null, "max": 500, "unit": "mg/kg", "method": "EN ISO 12937"},
+      "sediment": {"min": null, "max": null, "unit": "%", "method": "No separate selected limit"},
+      "free_glycerol": {"min": null, "max": 0.020, "unit": "% mass", "method": "EN 14105"},
+      "total_glycerol": {"min": null, "max": 0.25, "unit": "% mass", "method": "EN 14105"},
+      "ester": {"min": 96.5, "max": null, "unit": "% mass", "method": "EN 14103"},
+      "iodine": {"min": null, "max": 120, "unit": "g I₂/100 g", "method": "EN 14111"},
+      "cetane": {"min": 51, "max": null, "unit": "number", "method": "EN ISO 5165"},
+      "sulfur": {"min": null, "max": 10, "unit": "mg/kg", "method": "EN ISO 20846 / 20884"},
+      "oxidation": {"min": 8, "max": null, "unit": "h", "method": "EN 15751"},
+      "cloud": {"min": null, "max": null, "unit": "°C", "method": "Report; climatic grade dependent"},
+      "pour": {"min": null, "max": null, "unit": "°C", "method": "No universal limit; national/climatic requirements apply"}
+    }
+  },
+  "India IS 15607:2022 (edition reference only)": {
+    "edition": "IS 15607:2022, second revision; obtain controlled BIS text for limits and methods",
+    "limits": {}
+  }
+}

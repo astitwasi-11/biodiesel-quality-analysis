@@ -1,0 +1,19 @@
+{
+  "feedstock": "Waste Cooking Oil",
+  "oil_amount": 500,
+  "oil_unit": "mL",
+  "oil_density": 910,
+  "ffa_pct": null,
+  "moisture_pct": null,
+  "methanol_ml": 120,
+  "methanol_purity": 99.5,
+  "catalyst": "NaOH",
+  "catalyst_g": 5,
+  "catalyst_pct": 1,
+  "temperature_c": 60,
+  "time_min": 60,
+  "molar_ratio": 6,
+  "rpm": 600,
+  "conversion_pct": 90,
+  "actual_biodiesel_ml": null
+}
